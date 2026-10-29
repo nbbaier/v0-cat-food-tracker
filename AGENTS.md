@@ -318,5 +318,5 @@ The project includes GitHub Actions workflows for Claude Code integration:
    -  Security concerns
    -  Test coverage
 -  Posts review feedback as PR comments
--  Uses this CLAUDE.md file for context on coding conventions
+-  Uses this AGENTS.md file for context on coding conventions
 -  Requires `CLAUDE_CODE_OAUTH_TOKEN` secret to be configured
